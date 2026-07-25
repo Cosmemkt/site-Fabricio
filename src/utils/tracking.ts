@@ -15,7 +15,10 @@ export function getWhatsAppUrl(
   phone: string,
   message?: string
 ): string {
-  const cleanPhone = phone.replace(/\D/g, '');
+  let cleanPhone = phone.replace(/\D/g, '');
+  if (cleanPhone.length === 10 || cleanPhone.length === 11) {
+    cleanPhone = '55' + cleanPhone;
+  }
   const encodedMsg = encodeURIComponent(
     message || 'Olá, Dr. Fabrício. Vim pelo site e gostaria de uma orientação jurídica sobre o meu caso.'
   );
