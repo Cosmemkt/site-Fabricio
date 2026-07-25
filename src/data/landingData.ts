@@ -1,7 +1,7 @@
 import { ProblemCard, ServiceCategory, ProcessStep, FAQItem, TrackingConfig } from '../types';
 
 export const INITIAL_TRACKING_CONFIG: TrackingConfig = {
-  whatsappNumber: '5511999999999', // Editable via UI or code
+  whatsappNumber: '5548991774043', // Editable via UI or code
   defaultMessage: 'Olá, Dr. Fabrício. Vim pelo site e gostaria de uma orientação jurídica sobre o meu caso.',
   gtmId: 'GTM-XXXXXXX',
   googleAdsId: 'AW-123456789',
