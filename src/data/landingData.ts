@@ -3,7 +3,7 @@ import { ProblemCard, ServiceCategory, ProcessStep, FAQItem, TrackingConfig } fr
 export const INITIAL_TRACKING_CONFIG: TrackingConfig = {
   whatsappNumber: '5548991774043', // Editable via UI or code
   defaultMessage: 'Olá, Dr. Fabrício. Vim pelo site e gostaria de uma orientação jurídica sobre o meu caso.',
-  gtmId: 'GTM-XXXXXXX',
+  gtmId: 'GTM-JRNHH2X3',
   googleAdsId: 'AW-123456789',
   googleAdsLabel: 'AbCdEfGhIjK',
   ga4Id: 'G-XXXXXXXXXX',
@@ -50,6 +50,16 @@ export const PROBLEM_CARDS: ProblemCard[] = [
     badge: 'Convivência Familiar',
     ctaText: 'Regulamentar Visitas',
     prefilledMsg: 'Olá, Dr. Fabrício. Gostaria de orientação para regulamentar as visitas e datas de convivência com meus filhos.',
+  },
+  {
+    id: 'inventario-extrajudicial',
+    title: 'Precisa fazer Inventário Extrajudicial ou Partilha de Bens?',
+    subtitle: 'Inventário em Cartório e Sucessões',
+    description: 'O inventário extrajudicial em cartório é a via mais rápida e econômica de regularizar a transmissão de bens e heranças entre herdeiros concordantes.',
+    iconName: 'FileText',
+    badge: 'Rápido em Cartório',
+    ctaText: 'Consultar Inventário',
+    prefilledMsg: 'Olá, Dr. Fabrício. Gostaria de informações sobre inventário extrajudicial em cartório e partilha de bens.',
   },
   {
     id: 'revisao-reducao',
@@ -172,6 +182,42 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       },
     ],
   },
+  {
+    id: 'inventario-sucessoes',
+    title: 'Inventário Extrajudicial',
+    subtitle: 'Regularização ágil e segura da transmissão de bens e heranças em cartório',
+    iconName: 'FileText',
+    shortDesc: 'Processamento rápido de inventários em cartório de notas, com segurança jurídica e economia para os herdeiros.',
+    details: [
+      {
+        title: 'Inventário Extrajudicial em Cartório',
+        description: 'Procedimento realizado por escritura pública em poucas semanas, evitando processos judiciais demorados quando há concordância entre herdeiros capazes.',
+        situations: [
+          'Partilha amigável de imóveis, veículos, contas bancárias e cotas sociais',
+          'Conclusão ágil em semanas, sem a morosidade do Judiciário',
+          'Orientação completa quanto ao cálculo e recolhimento de impostos (ITCMD)',
+        ],
+      },
+      {
+        title: 'Planejamento Sucessório e Partilha Amigável',
+        description: 'Estruturação preventiva da divisão de bens e acordos familiares para evitar litígios futuros entre os envolvidos.',
+        situations: [
+          'Elaboração de minuta de partilha equilibrada entre herdeiros e meeiro(a)',
+          'Economia de custos tributários e emolumentos cartorários',
+          'Regularização de documentos de propriedade e adjudicação de bens',
+        ],
+      },
+      {
+        title: 'Sobrepartilha e Retificação de Escritura',
+        description: 'Complementação de inventário anterior para inclusão de bens omitidos ou correção de dados registrados.',
+        situations: [
+          'Descoberta de bens ou valores posteriores ao inventário inicial',
+          'Ajuste de qualificações ou dados cadastrais de imóveis e partes',
+          'Levantamento de valores retidos ou saldos bancários remanescentes',
+        ],
+      },
+    ],
+  },
 ];
 
 export const PROCESS_STEPS: ProcessStep[] = [
@@ -227,6 +273,16 @@ export const FAQS: FAQItem[] = [
     category: 'geral',
     question: 'Quanto tempo demora uma ação de alimentos ou regulamentação de guarda?',
     answer: 'O tempo varia conforme a comarca e se o processo é consensual (com acordo) ou litigioso (com disputa). Em casos urgentes, o advogado pode solicitar pedidos de tutela provisória (alimentos provisórios ou guarda provisória) para que haja uma decisão rápida logo no início do processo.',
+  },
+  {
+    category: 'geral',
+    question: 'Como funciona o Inventário Extrajudicial em Cartório?',
+    answer: 'O Inventário Extrajudicial é realizado diretamente em Cartório de Notas por escritura pública, sem necessidade de processo judicial demorado. Para ser realizado, exige que todos os herdeiros sejam maiores de idade, capazes e estejam em total acordo sobre a partilha de bens, sendo obrigatória a assistência de um advogado.',
+  },
+  {
+    category: 'geral',
+    question: 'Quais as vantagens do inventário em cartório em relação à Justiça?',
+    answer: 'A principal vantagem é a rapidez extraordinária (concluído em poucas semanas, contra anos na Justiça), além de menor burocracia, custos mais previsíveis e a facilidade de transferir e regularizar imóveis, contas e veículos de forma consensual entre a família.',
   },
   {
     category: 'geral',

@@ -2,7 +2,7 @@ import React from 'react';
 import { PROBLEM_CARDS } from '../data/landingData';
 import { TrackingConfig } from '../types';
 import { getWhatsAppUrl, trackConversion } from '../utils/tracking';
-import { AlertCircle, TrendingUp, Users, CalendarCheck, Scale, MessageCircle, ArrowRight } from 'lucide-react';
+import { AlertCircle, TrendingUp, Users, CalendarCheck, Scale, MessageCircle, ArrowRight, FileText } from 'lucide-react';
 
 interface ProblemCardsProps {
   config: TrackingConfig;
@@ -14,6 +14,7 @@ const iconMap: Record<string, React.ReactNode> = {
   Users: <Users className="w-6 h-6 text-amber-400" />,
   CalendarCheck: <CalendarCheck className="w-6 h-6 text-amber-400" />,
   Scale: <Scale className="w-6 h-6 text-amber-400" />,
+  FileText: <FileText className="w-6 h-6 text-amber-400" />,
 };
 
 export const ProblemCards: React.FC<ProblemCardsProps> = ({ config }) => {

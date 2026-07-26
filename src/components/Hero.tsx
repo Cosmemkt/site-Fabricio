@@ -56,6 +56,10 @@ export const Hero: React.FC<HeroProps> = ({ config, onScrollToForm, onScrollToDi
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-left max-w-xl mx-auto lg:mx-0">
               <div className="flex items-center space-x-2.5 text-xs sm:text-sm text-slate-300">
                 <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                <span>Inventário Extrajudicial em Cartório</span>
+              </div>
+              <div className="flex items-center space-x-2.5 text-xs sm:text-sm text-slate-300">
+                <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
                 <span>Cobrança de Pensão Atrasada</span>
               </div>
               <div className="flex items-center space-x-2.5 text-xs sm:text-sm text-slate-300">
@@ -65,10 +69,6 @@ export const Hero: React.FC<HeroProps> = ({ config, onScrollToForm, onScrollToDi
               <div className="flex items-center space-x-2.5 text-xs sm:text-sm text-slate-300">
                 <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
                 <span>Guarda Compartilhada e Unilateral</span>
-              </div>
-              <div className="flex items-center space-x-2.5 text-xs sm:text-sm text-slate-300">
-                <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>Regulamentação do Direito de Visitas</span>
               </div>
             </div>
 

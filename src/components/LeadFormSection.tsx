@@ -22,10 +22,11 @@ export const LeadFormSection: React.FC<LeadFormSectionProps> = ({ config }) => {
 
   const subjects = [
     'Pensão alimentícia',
-    'Guarda',
-    'Alimentos',
+    'Inventário extrajudicial em cartório',
+    'Guarda dos filhos',
     'Regulamentação de visitas',
-    'Outro assunto de Direito de Família',
+    'Alimentos e partilha',
+    'Outro assunto de Família ou Sucessões',
   ];
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {

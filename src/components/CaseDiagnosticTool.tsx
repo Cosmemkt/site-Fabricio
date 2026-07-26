@@ -15,6 +15,7 @@ export const CaseDiagnosticTool: React.FC<CaseDiagnosticToolProps> = ({ config }
 
   const subjects = [
     { id: 'pensao', label: 'Pensão Alimentícia', desc: 'Fixação, cobrança de atrasados ou revisão de valor' },
+    { id: 'inventario', label: 'Inventário Extrajudicial', desc: 'Realização em cartório de notas e partilha de bens' },
     { id: 'guarda', label: 'Guarda dos Filhos', desc: 'Guarda compartilhada, unilateral ou alteração' },
     { id: 'visitas', label: 'Regulamentação de Visitas', desc: 'Definição de horários, feriados e férias' },
     { id: 'alimentos', label: 'Direito de Alimentos Geral', desc: 'Direitos dos filhos e dependentes econômicos' },
@@ -26,6 +27,12 @@ export const CaseDiagnosticTool: React.FC<CaseDiagnosticToolProps> = ({ config }
       'Nunca houve fixação judicial e preciso pedir a pensão agora',
       'O valor atual está desatualizado em relação às necessidades da criança',
       'Minha capacidade financeira mudou e preciso pedir a redução/revisão',
+    ],
+    inventario: [
+      'Herdeiros maiores e capazes interessados em inventário rápido em cartório',
+      'Necessidade de partilha amigável de imóveis, veículos ou saldos bancários',
+      'Dúvidas sobre cálculo de impostos (ITCMD) e documentos exigidos',
+      'Elaboração de acordo de partilha ou planejamento sucessório',
     ],
     guarda: [
       'Preciso definir a guarda após o fim do relacionamento',

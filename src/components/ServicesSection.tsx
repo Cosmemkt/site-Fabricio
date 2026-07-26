@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { SERVICE_CATEGORIES } from '../data/landingData';
 import { TrackingConfig } from '../types';
 import { getWhatsAppUrl, trackConversion } from '../utils/tracking';
-import { DollarSign, ShieldCheck, HeartHandshake, Check, MessageCircle, ChevronDown, ChevronUp } from 'lucide-react';
+import { DollarSign, ShieldCheck, HeartHandshake, FileText, Check, MessageCircle, ChevronDown, ChevronUp } from 'lucide-react';
 
 interface ServicesSectionProps {
   config: TrackingConfig;
@@ -12,6 +12,7 @@ const categoryIcons: Record<string, React.ReactNode> = {
   DollarSign: <DollarSign className="w-6 h-6 text-amber-400" />,
   ShieldCheck: <ShieldCheck className="w-6 h-6 text-amber-400" />,
   HeartHandshake: <HeartHandshake className="w-6 h-6 text-amber-400" />,
+  FileText: <FileText className="w-6 h-6 text-amber-400" />,
 };
 
 export const ServicesSection: React.FC<ServicesSectionProps> = ({ config }) => {
